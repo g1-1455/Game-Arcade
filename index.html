@@ -1,0 +1,164 @@
+
+                        <!DOCTYPE html>
+                        <html lang="en">
+                        <head>
+                            <meta charset="UTF-8">
+                            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+							<style>
+								body {
+									background-color: white; /* Ensure the iframe has a white background */
+								}
+
+								
+							</style>
+                        </head>
+                        <body>
+                            <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game Arcade</title>
+  <style>
+    :root {
+      --bg: #0a0e1a;
+      --card: #121829;
+      --accent: #00d4ff;
+      --accent2: #7b5cff;
+      --text: #e6edf3;
+      --muted: #8b98a9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, Arial, sans-serif;
+      background: radial-gradient(circle at top, #14203a 0%, var(--bg) 60%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+    header { text-align: center; margin-bottom: 40px; }
+    header h1 {
+      font-size: 2.4rem;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      letter-spacing: 1px;
+    }
+    header p { color: var(--muted); margin-top: 8px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 24px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid #1e2740;
+      border-radius: 14px;
+      overflow: hidden;
+      transition: transform .2s, box-shadow .2s, border-color .2s;
+      display: flex;
+      flex-direction: column;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: var(--accent);
+      box-shadow: 0 10px 30px rgba(0,212,255,.15);
+    }
+    .thumb {
+      height: 150px;
+      background: linear-gradient(135deg, #0d1426, #1a2540);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+    }
+    .card-body { padding: 16px; flex: 1; display: flex; flex-direction: column; }
+    .card-body h2 { font-size: 1.1rem; margin-bottom: 6px; }
+    .card-body p { color: var(--muted); font-size: .85rem; flex: 1; }
+    .play-btn {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 10px 16px;
+      text-align: center;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      color: #001018;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: opacity .2s;
+    }
+    .play-btn:hover { opacity: .85; }
+    footer { text-align: center; color: var(--muted); margin-top: 50px; font-size: .8rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎮 Game Arcade</h1>
+    <p>Pick a game and click Play</p>
+  </header>
+
+  <main class="grid">
+    <!-- 1 -->
+    <div class="card">
+      <div class="thumb">🚇</div>
+      <div class="card-body">
+        <h2>Metro Rush: World Tour</h2>
+        <p>Race through the metro network around the world.</p>
+        <a class="play-btn" href="metro-rush-world-tour.html">▶ Play</a>
+      </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="card">
+      <div class="thumb">🌌</div>
+      <div class="card-body">
+        <h2>Anti-Gravity: Neon Territory</h2>
+        <p>Defy gravity in a neon-lit arena.</p>
+        <a class="play-btn" href="Mr_LI_Antigravity_neon-territory.html">▶ Play</a>
+      </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="card">
+      <div class="thumb">🤖</div>
+      <div class="card-body">
+        <h2>GPT V1</h2>
+        <p>The original GPT-built experiment.</p>
+        <a class="play-btn" href="Mr_Li_GPT_V1.html">▶ Play</a>
+      </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="card">
+      <div class="thumb">⚡</div>
+      <div class="card-body">
+        <h2>Core Rush</h2>
+        <p>Protect and capture the core in fast-paced action.</p>
+        <a class="play-btn" href="Mr_Li_Qwen4_core-rush.html">▶ Play</a>
+      </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="card">
+      <div class="thumb">🌐</div>
+      <div class="card-body">
+        <h2>Neon Territory (Claude)</h2>
+        <p>Claim territory in a glowing grid world.</p>
+        <a class="play-btn" href="MR.Li_Claude_neon-territory.html">▶ Play</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>Hosted on Netlify Drop • Made by Mr. Li</footer>
+</body>
+</html>
+
+							<script>
+                            	
+							</script>
+                        </body>
+                        </html>
+                    
